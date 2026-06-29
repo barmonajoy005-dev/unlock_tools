@@ -1,6 +1,4 @@
-
 #!/bin/bash
-
 # Control URLs
 KEY_URL="https://pastebin.com/raw/dwKMkz0u"
 STATUS_URL="https://pastebin.com/raw/kXBBM8mR"
@@ -11,15 +9,7 @@ echo -e "\e[1;36m═════════════════════
 echo -e "  \e[1;33mMENU BOOTLODER UNLOCK SERVER  "
 echo -e "\e[1;36m═════════════════════════════════════════"
 
-
 echo ""
-
-
-
-
-
-
-
 
 # Key verification
 echo -e "\e[1;33mEnter Key:\e[0m "
@@ -29,33 +19,18 @@ STORED_KEY=$(curl -sL "$KEY_URL" || { echo -e "\e[1;31m✗ Connection error\e[0m
 [ "$USER_KEY" != "$STORED_KEY" ] && echo -e "\e[1;31m✗ Invalid Key\e[0m" && exit 1
 
 # Apply rules
-
-
-
-
-# Apply rules
 STATUS=$(curl -sL "$STATUS_URL")
 case "$STATUS" in
     active)
 
-
-
-
 while true
 do
 
-clear
 
 echo -e "\e[1;36m═════════════════════════════════════════"
 echo -e "  \e[1;33mMENU BOOTLODER UNLOCK SERVER  "
 echo -e "\e[1;36m═════════════════════════════════════════"
-
-
 echo ""
-
-    
-    
-
     echo "==============================="
     echo "  MOTOROLA UNLOCK TOOLS "
     echo "       AJOY BORMON        "
@@ -67,14 +42,6 @@ echo ""
     echo "4. Unlock bootloder "
     echo "0. Exit"    
     
-    
-    
-    
-    
-    
-    
-    
-
     read -p "Choose option: " choice
 
     case $choice in
@@ -111,6 +78,9 @@ echo ""
             echo "Invalid option!"
             ;;
     esac
+    
+    echo -e "\n🔁 Press Enter to return to menu"
+    read dummy
 
     echo ""
 done
